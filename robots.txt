@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-SITE.netlify.app/sitemap.xml
+Sitemap: https://water-damage-louviers-co.netlify.app/sitemap.xml
